@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora Cuadrática</string>
+    <string name="hint_coeficiente_a">Coeficiente a (no puede ser 0)</string>
+    <string name="hint_coeficiente_b">Coeficiente b</string>
+    <string name="hint_coeficiente_c">Coeficiente c</string>
+    <string name="btn_calcular">CALCULAR RAÍCES</string>
+    <string name="calculator_icon">Calculator Icon</string>
+</resources>
